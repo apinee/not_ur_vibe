@@ -29,3 +29,7 @@ jobs:
     - name: Run Diagnostics Self-Check
       run: |
         python scripts/doctor.py --json
+
+    - name: Validate Standalone Skills
+      run: |
+        python scripts/package_skills.py --check

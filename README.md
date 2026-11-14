@@ -162,6 +162,19 @@ Learning progress and project maps are stored in a local `.vibewise/` folder:
 
 ---
 
+## Standalone Skills (Marketplace-Ready)
+
+The core workflows are also published as four self-contained `SKILL.md` skills in
+[`marketplace-skills/`](marketplace-skills/): `learning-first-pair-programmer`,
+`senior-code-review-gate`, `root-cause-bug-explainer`, and `owasp-security-radar`.
+Each works in any agent that supports Agent Skills. Build upload-ready zips with:
+
+```sh
+python3 scripts/package_skills.py
+```
+
+---
+
 ## Testing & Diagnostics
 
 Verify your setup with the built-in doctor:
